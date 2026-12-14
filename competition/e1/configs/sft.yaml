@@ -1,0 +1,41 @@
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+attn_implementation: sdpa
+use_liger_kernel: false
+dataset: competition/e1/data/train.jsonl
+tools_field: tools
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+- gate_proj
+- up_proj
+- down_proj
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+num_train_epochs: 1.0
+learning_rate: 9.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 12
+max_length: 2048
+output_dir: sft
+eval_strategy: 'no'
+save_strategy: epoch
+save_total_limit: 1
+save_only_model: true
+logging_steps: 10
+report_to: none
+seed: 101
+conversation_field: messages
+assistant_message_template: '<|im_start|>assistant
+
+  '
+packing: false
+max_steps: 192

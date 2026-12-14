@@ -1,0 +1,16 @@
+{
+  "trainer_commit": "b33183caa566f75af85d7d9d71b53f28ac91bd47",
+  "data_sha256": {
+    "direct-tasks.jsonl": "fcd720ebf97baf2cccff9221b6c9f51f608b222c57d34165890db0ce5d8a607c",
+    "environment-pool.jsonl": "2a8ea8e202641f08f9fa6fb424917ad26f4ef9bd29202417e65cc7e9493d2396",
+    "offline-groups.jsonl": "8444115591f7abc95dd11bde7489399de722169f6466ed4e5564f1a9b32b16ad",
+    "train.jsonl": "9cc14bd99ed24a7b0e6d74f8125b47a4f87023458ce20c779cfc9c9b38a45603"
+  },
+  "schedule_sha256": "729ba2ce0d18994464a63afaab4b643bbd91de4900e5aa3ca94c73057077bcf8",
+  "schedule_seed": 101,
+  "schedule_updates": 48,
+  "rollout_engine_seed": 0,
+  "rollout_request_seed": null,
+  "trainer_image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+  "rollout_image": "public.ecr.aws/whitecircle/halo:vllm-0.32.0-1.3.0"
+}
