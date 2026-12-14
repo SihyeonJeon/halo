@@ -89,7 +89,7 @@ finetune:
   eval_command: bash competition/e1/evaluate.sh "$MODEL" "$SEED"
   eval_data: NVIDIA When2Call pinned test release, 451 sealed confirmation IDs in
     competition/tool_necessity/when2call_splits.json
-  post: ''
+  post: https://x.com/jeonsihyeo12088/status/2132290368783917120
 partner:
   used: Modal H100s ran E1 supervised training, two-GPU environmental GRPO, offline
     GRPO and native tool evaluation. Seed-101 training and used-set evaluation took
@@ -97,7 +97,7 @@ partner:
     $2.19, $0.27 and $0.39. The SFT GPU estimate was $0.97.
   url: https://huggingface.co/spaces/Sihyeon02/halo-tool-necessity-writeup
   video: ''
-final_review: false
+final_review: true
 trajectories:
 - https://huggingface.co/datasets/Sihyeon02/halo-tool-necessity-trajectories/resolve/b8e5af54887d97e5e6768efef572684a28afcaf2/trajectories-review.tar.gz
 builds_on:
